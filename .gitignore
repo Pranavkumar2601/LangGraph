@@ -1,28 +1,27 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv/
-venv/
-ENV/
-
 # Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Local editor and operating system files
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
 .idea/
+
+# OS files
 .DS_Store
 Thumbs.db
-
